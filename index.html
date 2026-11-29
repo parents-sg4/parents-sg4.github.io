@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Collectif indépendant de parents d’élèves de Sophie Germain : droit à l’éducation pour tous, retour en classe sans tarder et actions légales et pacifiques.">
+  <meta name="description" content="Collectif indépendant de parents d’élèves de Sophie Germain : droit à l’éducation pour tous, retour en classe sans conditions et actions légales et pacifiques.">
   <meta name="theme-color" content="#ffffff">
   <title>Collectif indépendant de parents d’élèves de Sophie Germain</title>
   <style>
@@ -55,12 +55,19 @@
     strong { font-weight: 700; }
 
 
-    .actions {
+    .actions,
+    .seen-and-heard {
       max-width: 660px;
       margin-top: 3rem;
       padding-top: 1.5rem;
       border-top: 1px solid #d8d8d8;
       font-size: 1.05rem;
+    }
+
+    .testimony blockquote {
+      margin: 0 0 1.35rem;
+      padding-left: 1rem;
+      border-left: 3px solid #b5b5b5;
     }
 
     h2 {
@@ -83,6 +90,14 @@
       font-size: 1.05rem;
     }
 
+    .section-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .section-links a,
     .contact a {
       color: inherit;
       text-underline-offset: 0.18em;
@@ -98,28 +113,49 @@
 <body>
   <main>
     <h1>Collectif indépendant de parents d’élèves de Sophie Germain</h1>
+    <nav class="section-links" aria-label="Rubriques">
+      <a href="#nos-actions">Nos actions</a>
+      <a href="#vu-et-entendu">Vu et entendu</a>
+      <a href="#rejoignez-nous">Rejoignez-nous !</a>
+    </nav>
     <section class="presentation" aria-label="Présentation de l’association">
-      <p>Nous sommes un collectif indépendant de parents d’élèves du lycée Sophie Germain, réunis autour d’un seul objectif : permettre le <strong>retour en classe sans tarder</strong>.</p>
+      <p>Nous sommes un collectif indépendant de parents d’élèves du lycée Sophie Germain, réunis autour d’un seul objectif : permettre le <strong>retour en classe sans conditions</strong>.</p>
 
       <p>Nous partageons des valeurs républicaines, notamment le respect de la démocratie, <strong>le droit à l’éducation pour tous</strong> et le refus de toutes les discriminations.</p>
 
       <p>Nous menons des actions <strong>légales et pacifiques</strong> pour assumer notre responsabilité de parents, en coordination avec d’autres acteurs.</p>
     </section>
 
-    <section class="actions" aria-label="Nos actions">
-      <h2>Nos actions</h2>
-      <p>Par des actions <strong>légales et pacifiques</strong>, nous voulons défendre le <strong>droit à l’éducation pour tous</strong> et permettre le <strong>retour en classe sans tarder</strong>.</p>
+    <section class="actions" aria-labelledby="nos-actions">
+      <h2 id="nos-actions" tabindex="-1">Nos actions</h2>
+      <p>Par des actions <strong>légales et pacifiques</strong>, nous voulons défendre le <strong>droit à l’éducation pour tous</strong> et permettre le <strong>retour en classe sans conditions</strong>.</p>
       <ul>
         <li><strong>Lettres</strong>, notamment à la préfecture, aux fédérations de parents et au rectorat</li>
         <li><strong>Saisine de la justice</strong>, notamment par un référé-liberté</li>
         <li><strong>Présence matinale devant le lycée</strong> pour faciliter l’accès des élèves</li>
-        <li><strong>Coordination</strong> avec d’autres collectifs de parents de lycées bloqués</li>
+        <li><strong>Coordination</strong> avec d’autres <a href="https://www.change.org/p/pour-la-reprise-imm%C3%A9diate-et-durable-des-cours-dans-les-lyc%C3%A9es-parisiens">collectifs de parents</a> de lycées bloqués</li>
         <li><strong>Dialogue</strong> avec la direction et les associations de parents</li>
       </ul>
     </section>
 
+    <section class="seen-and-heard" aria-labelledby="vu-et-entendu">
+      <h2 id="vu-et-entendu" tabindex="-1">Vu et entendu</h2>
+      <article class="testimony" aria-labelledby="temoignage">
+        <h3 id="temoignage">Témoignage d’un parent d’élève</h3>
+        <p>Vendredi 27 novembre 2026, dans le gymnase du lycée Sophie Germain  devant la Rectrice, le Directeur Académique des Services de l’Education Nationale, le Proviseur et l’assemblée de parents d’élèves, un parent d'élève de Terminale a lu le texte suivant:</p>
+        <blockquote>
+          <p>« Concernant la situation dans notre lycée, je ne comprends pas comment une minorité d’élèves, pour la quasi-totalité mineurs, peut parvenir à bloquer un établissement.</p>
+          <p>En tant que parent et responsable de mon enfant, je souhaite que les cours reprennent sans délai. Cela fera bientôt deux mois que les élèves de ce lycée sont privés de cours, alors même que l’éducation, essentielle à leur équilibre, à leur développement et à la construction de leur avenir, devrait être une priorité absolue.</p>
+          <p>Il appartient aux autorités de l’État de garantir aux élèves l’accès à leurs salles de classe. Il est incompréhensible qu’une poignée d’élèves puisse en empêcher l’accès et priver les autres de leur droit à l’éducation. L’État doit rétablir une situation normale et permettre la reprise des cours.</p>
+          <p>Si cela s’avère impossible, un véritable enseignement à distance, avec de vrais cours en ligne et non une simple distribution d’exercices, aurait dû être mis en place depuis longtemps.</p>
+          <p>Je constate donc un double manquement : celui de ne pas rétablir l’accès aux classes et celui de ne pas assurer, à défaut, la continuité d’un véritable enseignement.</p>
+          <p>On ne peut tout simplement pas laisser une minorité d’élèves imposer sa loi et compromettre ainsi l’éducation et l’avenir des autres. »</p>
+        </blockquote>
+      </article>
+    </section>
+
     <footer class="contact">
-      <h2>Rejoignez-nous !</h2>
+      <h2 id="rejoignez-nous" tabindex="-1">Rejoignez-nous !</h2>
       <h3><a href="mailto:parents.sg4@gmail.com">parents.sg4@gmail.com</a></h3>
     </footer>
   </main>
